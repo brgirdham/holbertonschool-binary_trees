@@ -1,4 +1,4 @@
-#include "binary_trees.c"
+#include "binary_trees.h"
 /**
 * binary_tree_node - creates binary tree node
 * @parent: parent node
