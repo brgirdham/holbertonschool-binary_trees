@@ -1,6 +1,6 @@
 #include "binary_trees.h"
 /**
-* binary_tree_is_leaf - checks whether node is a leaf or not
+* binary_tree_is_root - checks whether node is a root or not
 * @node: to be checked if leaf
 * Return: integer
 */
