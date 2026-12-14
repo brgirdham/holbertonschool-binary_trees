@@ -3,7 +3,7 @@
 * binary_tree_node - creates binary tree node
 * @parent: parent node
 * @value: value of node
-* Return - Pointer: new, otherwise NULL
+* Return: Pointer new, otherwise NULL
 */
 binary_tree_t *binary_tree_node(binary_tree_t *parent, int value)
 {
