@@ -1,8 +1,8 @@
 #include "binary_trees.h"
 /**
 * binary_tree_delete - deletes entire tree
-* @parent: parent node
-* @value: value of node
+* @tree: tree to be deleted
+* 
 * Return: Void
 */
 void binary_tree_delete(binary_tree_t *tree)
