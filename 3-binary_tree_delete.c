@@ -2,7 +2,6 @@
 /**
 * binary_tree_delete - deletes entire tree
 * @tree: tree to be deleted
-* 
 * Return: Void
 */
 void binary_tree_delete(binary_tree_t *tree)
