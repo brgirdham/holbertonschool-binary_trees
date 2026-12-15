@@ -2,7 +2,7 @@
 /**
 * binary_tree_preorder - checks binary tree using pre-order traversal
 * @tree: pointer to a tree
-* @int: integer
+* @func: functiom
 * Return: integer
 */
 void binary_tree_preorder(const binary_tree_t *tree, void (*func)(int))
