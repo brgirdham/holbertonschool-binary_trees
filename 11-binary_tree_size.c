@@ -11,7 +11,7 @@ if (tree == NULL)
 {
 return (0);
 }
-left = binary_tree_depth(tree->left);
-right = binary_tree_depth(tree->right);
+left = binary_tree_size(tree->left);
+right = binary_tree_size(tree->right);
 return (left + right + 1);
 }
