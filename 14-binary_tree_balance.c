@@ -15,8 +15,8 @@ static size_t tree_height(const binary_tree_t *tree)
 	{
 		return (0);
 	}
-	l = tree_height(tree->left);
-	r = tree_height(tree->right);
+	left = tree_height(tree->left);
+	right = tree_height(tree->right);
 	if (left > right)
 	{
 		return (left + 1);
