@@ -2,6 +2,7 @@
 /**
 * binary_tree_balance - checks binary tree heights on either side
 * @tree: pointer to a tree
+* tree_height - static function to account for tree height
 * Return: integer
 */
 static size_t tree_height(const binary_tree_t *tree)
